@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b1120;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #111a2e;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: #00d4ff;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #00d4ff;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.hero span {
+    color: #00d4ff;
+}
+
+.hero p {
+    color: #bdc8da;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #00d4ff;
+    color: #07111f;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+h2 {
+    color: #00d4ff;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+section p {
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+.skills, .projects {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: #17243b;
+    padding: 25px;
+    border-radius: 12px;
+    width: 220px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #203451;
+}
+
+.card h3 {
+    color: #00d4ff;
+    margin-bottom: 12px;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background: #17243b;
+    color: white;
+}
+
+button {
+    background: #00d4ff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer {
+    background: #111a2e;
+    text-align: center;
+    padding: 20px;
+    color: #bdc8da;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav a {
+        margin: 6px;
+        font-size: 13px;
+    }
+    .hero h1 {
+        font-size: 35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MyPortfolio.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Hello, I'm <span>Prashant Mishra</span></h1>
+    <p>I'm a Web Developer & Creative Designer.</p>
+    <a href="#about" class="btn">Explore My Website</a>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello! I'm a passionate learner and web developer.
+        I love creating beautiful websites and learning
+        new technologies. Welcome to my personal portfolio!
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+        <div class="card"><h3>HTML</h3><p>Web Structure</p></div>
+        <div class="card"><h3>CSS</h3><p>Web Designing</p></div>
+        <div class="card"><h3>JavaScript</h3><p>Web Development</p></div>
+        <div class="card"><h3>Java</h3><p>Programming</p></div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>My First Website</h3>
+            <p>A beautiful responsive website.</p>
+        </div>
+        <div class="card">
+            <h3>Calculator</h3>
+            <p>A simple calculator project.</p>
+        </div>
+        <div class="card">
+            <h3>Portfolio</h3>
+            <p>My personal portfolio website.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 MyPortfolio. All Rights Reserved.</p>
+</footer>
+
+<script>
+function sendMessage(event) {
+    event.preventDefault();
+    alert("Thanks for contacting me!");
+}
+</script>
+
+</body>
+</html>
